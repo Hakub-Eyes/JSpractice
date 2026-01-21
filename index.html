@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice Exercises</title>
+</head>
+<body onload="myFunction()">
+
+<script>
+    function myFunction() {
+        alert("Welcome to my page!");
+    }
+    function paraFunction(){
+        alert("You double clicked the 2nd paragraph!");
+    }
+    function paraFunction1(){
+        document.getElementById("para1").style.backgroundColor = "green";
+    }
+    function paraFunction3(){
+        document.getElementById("para4").style.backgroundColor = "navyblue";
+    }
+    function paraFunction2(){
+        document.getElementById("para3").style.backgroundColor = "green";
+    }
+</script>
+
+<p id="para1" onmouseover="paraFunction1()">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Officiis amet rerum voluptatem nobis saepe suscipit ducimus praesentium dignissimos officia id voluptatibus culpa doloremque facilis laboriosam voluptate, ea, distinctio optio. Aliquam?</p>
+
+<p id="para2" ondblclick="paraFunction()">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Maiores, optio quas amet quisquam dolor aspernatur deleniti non alias blanditiis dolorum, perferendis debitis eos ea pariatur. Esse incidunt delectus laboriosam ut.</p>
+
+<p id="para3" onmouseover="paraFunction2()">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Expedita totam ipsa ex officia aliquam accusantium voluptates laborum. Quas rem, necessitatibus ullam non aliquam, itaque inventore tenetur nulla tempora quisquam dolores.</p>
+
+<p id="para4" onmousewheel="paraFunction3()">Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat, corrupti. Numquam animi iure libero eaque est laudantium enim repudiandae inventore corrupti provident architecto alias, veritatis voluptatum facere, rerum, ratione adipisci!</p>
+
+</body>
+</html>
